@@ -1,0 +1,7 @@
+tile_id,annotation_a,annotation_b,interseccion_px,iou,solapamiento_menor_pct,requiere_revision
+T1024_X3515_Y1256,original:OBJ_007,original:OBJ_336,1,1.3e-05,0.003,False
+T1024_X1926_Y2116,original:OBJ_024,original:OBJ_026,17,8.4e-05,0.017,False
+T1024_X1926_Y2116,original:OBJ_028,original:OBJ_349,144,0.002071,1.403,False
+T1024_X2549_Y2003,original:OBJ_028,original:OBJ_349,144,0.001019,0.237,False
+T1024_X4132_Y10803,master:dde0eaa5-14ed-49a3-8656-7c413623526a,original:OBJ_287,3,1.9e-05,0.004,False
+T640_X5208_Y10208,original:OBJ_251,original:OBJ_252,1,8e-06,0.003,False

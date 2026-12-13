@@ -1,0 +1,84 @@
+archivo_coco,split,image_id,file_name,origen_nombre,ancho,alto,x_pixel,y_pixel,estado_espacial,anotaciones,procedencia_verificada
+train/_annotations.coco.json,train,1,anterior__tile_x02304_y13056_png.rf.8c5a3b449ef6834392c2023f2241132a.jpg,anterior,1024,1024,2304,13056,ORIGEN_DENTRO_NO_VERIFICADO,19,False
+train/_annotations.coco.json,train,2,anterior__tile_x02304_y16896_png.rf.2609d41cc148ee0a7dfb6129bdd91e8b.jpg,anterior,1024,1024,2304,16896,FUERA_RASTER_ACTUAL,1,False
+train/_annotations.coco.json,train,3,anterior__tile_x03072_y14592_png.rf.9df3cc9ec765d12d5258a671f7e5bc54.jpg,anterior,1024,1024,3072,14592,FUERA_RASTER_ACTUAL,20,False
+train/_annotations.coco.json,train,4,anterior__tile_x03072_y15360_png.rf.543f5430eb7bc9627ac4d8ec7b587532.jpg,anterior,1024,1024,3072,15360,FUERA_RASTER_ACTUAL,17,False
+train/_annotations.coco.json,train,5,anterior__tile_x03072_y16128_png.rf.e4e8a094d9321909ecdb7f2761fb48ab.jpg,anterior,1024,1024,3072,16128,FUERA_RASTER_ACTUAL,10,False
+train/_annotations.coco.json,train,6,anterior__tile_x03840_y06144_png.rf.f229f8617d7d417f3fe6bbb8ecbdcdbb.jpg,anterior,1024,1024,3840,6144,ORIGEN_DENTRO_NO_VERIFICADO,14,False
+train/_annotations.coco.json,train,7,anterior__tile_x04608_y14592_png.rf.bad277e7eab7475c1ad701a47c2ca24a.jpg,anterior,1024,1024,4608,14592,FUERA_RASTER_ACTUAL,16,False
+train/_annotations.coco.json,train,8,anterior__tile_x06144_y10752_png.rf.a492d0748b1e74f67ed5067daf56fe4f.jpg,anterior,1024,1024,6144,10752,ORIGEN_DENTRO_NO_VERIFICADO,15,False
+train/_annotations.coco.json,train,9,anterior__tile_x06912_y07680_png.rf.60bc87c50cb02f4e075ee8340bd7318f.jpg,anterior,1024,1024,6912,7680,ORIGEN_DENTRO_NO_VERIFICADO,14,False
+train/_annotations.coco.json,train,10,anterior__tile_x07680_y01536_png.rf.a9036edba5eb94929567e00e8c42de57.jpg,anterior,1024,1024,7680,1536,ORIGEN_DENTRO_NO_VERIFICADO,12,False
+train/_annotations.coco.json,train,11,anterior__tile_x07680_y03072_png.rf.63e5026aa2e110b3f1a6640826a3c36e.jpg,anterior,1024,1024,7680,3072,ORIGEN_DENTRO_NO_VERIFICADO,21,False
+train/_annotations.coco.json,train,12,anterior__tile_x07680_y06912_png.rf.bca51500ac5659f153dca8ed89dbf076.jpg,anterior,1024,1024,7680,6912,ORIGEN_DENTRO_NO_VERIFICADO,10,False
+train/_annotations.coco.json,train,13,anterior__tile_x07680_y09216_png.rf.4dd54d90cefd3229d488e5830ee9abbb.jpg,anterior,1024,1024,7680,9216,ORIGEN_DENTRO_NO_VERIFICADO,11,False
+train/_annotations.coco.json,train,14,anterior__tile_x07680_y09984_png.rf.2896021d02dd5c228fc54dee3cc9e03d.jpg,anterior,1024,1024,7680,9984,ORIGEN_DENTRO_NO_VERIFICADO,10,False
+train/_annotations.coco.json,train,15,anterior__tile_x07680_y10752_png.rf.27f55fdbeb49ca7fcd3c951a95a987f5.jpg,anterior,1024,1024,7680,10752,ORIGEN_DENTRO_NO_VERIFICADO,14,False
+train/_annotations.coco.json,train,16,anterior__tile_x07680_y12288_png.rf.1fea9769bf9e7cd99e0ea0c28acda0ed.jpg,anterior,1024,1024,7680,12288,ORIGEN_DENTRO_NO_VERIFICADO,10,False
+train/_annotations.coco.json,train,17,anterior__tile_x08448_y07680_png.rf.d209664abcde75ef0c001c34c4d407eb.jpg,anterior,1024,1024,8448,7680,ORIGEN_DENTRO_NO_VERIFICADO,9,False
+train/_annotations.coco.json,train,18,anterior__tile_x08448_y11520_png.rf.5cb2c35f634c000e23d20b8e9e17b468.jpg,anterior,1024,1024,8448,11520,ORIGEN_DENTRO_NO_VERIFICADO,7,False
+train/_annotations.coco.json,train,19,anterior__tile_x09216_y05376_png.rf.6461a9cd486a7e2d865b508f221cac6d.jpg,anterior,1024,1024,9216,5376,FUERA_RASTER_ACTUAL,15,False
+train/_annotations.coco.json,train,20,anterior__tile_x15360_y02304_png.rf.d8c30d4716dc6bd2aeb4665dd99ab6eb.jpg,anterior,1024,1024,15360,2304,FUERA_RASTER_ACTUAL,17,False
+train/_annotations.coco.json,train,21,anterior__tile_x15360_y03072_png.rf.89323207dc6b55464c1c799e0b7873a9.jpg,anterior,1024,1024,15360,3072,FUERA_RASTER_ACTUAL,10,False
+train/_annotations.coco.json,train,22,anterior__tile_x15360_y03840_png.rf.4e451b4e3ce16b59c6c285cccbb4ef3e.jpg,anterior,1024,1024,15360,3840,FUERA_RASTER_ACTUAL,7,False
+train/_annotations.coco.json,train,23,anterior__tile_x15360_y17664_png.rf.2c2c606c3cf55a29f7af90d0e1edfe73.jpg,anterior,1024,1024,15360,17664,FUERA_RASTER_ACTUAL,1,False
+train/_annotations.coco.json,train,24,anterior__tile_x16128_y03072_png.rf.68bb79d9013e7ff29a05dfa709196f16.jpg,anterior,1024,1024,16128,3072,FUERA_RASTER_ACTUAL,16,False
+train/_annotations.coco.json,train,25,anterior__tile_x16896_y03072_png.rf.a11a5a7a9ef0c3277c04b46a580721b7.jpg,anterior,1024,1024,16896,3072,FUERA_RASTER_ACTUAL,6,False
+train/_annotations.coco.json,train,26,anterior__tile_x16896_y03840_png.rf.c52cabab9c230a1d95ed7e3789a2f935.jpg,anterior,1024,1024,16896,3840,FUERA_RASTER_ACTUAL,7,False
+train/_annotations.coco.json,train,27,anterior__tile_x16896_y04608_png.rf.58c736701d4f8c5ed01930b229303624.jpg,anterior,1024,1024,16896,4608,FUERA_RASTER_ACTUAL,10,False
+train/_annotations.coco.json,train,28,anterior__tile_x17664_y05376_png.rf.5c1b4cb6704a133616cae40ed8c1d4a3.jpg,anterior,1024,1024,17664,5376,FUERA_RASTER_ACTUAL,8,False
+train/_annotations.coco.json,train,29,anterior__tile_x17664_y06144_png.rf.8775a98f30a1b42933048c7c862a199f.jpg,anterior,1024,1024,17664,6144,FUERA_RASTER_ACTUAL,2,False
+train/_annotations.coco.json,train,30,anterior__tile_x17664_y14592_png.rf.e74ce127ba730d76e622596b8e4377af.jpg,anterior,1024,1024,17664,14592,FUERA_RASTER_ACTUAL,13,False
+train/_annotations.coco.json,train,31,anterior__tile_x18432_y06144_png.rf.33a7b475a70714922b642e0f0e9152e9.jpg,anterior,1024,1024,18432,6144,FUERA_RASTER_ACTUAL,10,False
+train/_annotations.coco.json,train,32,anterior__tile_x18432_y13824_png.rf.cec560657a4cd64c8add9aecdffa5517.jpg,anterior,1024,1024,18432,13824,FUERA_RASTER_ACTUAL,7,False
+train/_annotations.coco.json,train,33,anterior__tile_x18432_y15360_png.rf.fac8467f3dded6117cd4500b55e22be2.jpg,anterior,1024,1024,18432,15360,FUERA_RASTER_ACTUAL,5,False
+train/_annotations.coco.json,train,34,anterior__tile_x19968_y09984_png.rf.8784e4ba4008ad6614d0ffb44273860f.jpg,anterior,1024,1024,19968,9984,FUERA_RASTER_ACTUAL,3,False
+train/_annotations.coco.json,train,35,anterior__tile_x19968_y10752_png.rf.3de9fc7f81b792f4b70079b93dcfb520.jpg,anterior,1024,1024,19968,10752,FUERA_RASTER_ACTUAL,2,False
+train/_annotations.coco.json,train,36,nublado__vuelo nublado_transparent_mosaic_group1_b000_001_x004352_y001024.png,nublado,1024,1024,4352,1024,ORIGEN_DENTRO_NO_VERIFICADO,5,False
+train/_annotations.coco.json,train,37,nublado__vuelo nublado_transparent_mosaic_group1_b000_001_x004352_y001792.png,nublado,1024,1024,4352,1792,ORIGEN_DENTRO_NO_VERIFICADO,2,False
+train/_annotations.coco.json,train,38,nublado__vuelo nublado_transparent_mosaic_group1_b000_001_x005120_y001792.png,nublado,1024,1024,5120,1792,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,39,nublado__vuelo nublado_transparent_mosaic_group1_b000_001_x005120_y002560.png,nublado,1024,1024,5120,2560,ORIGEN_DENTRO_NO_VERIFICADO,2,False
+train/_annotations.coco.json,train,40,nublado__vuelo nublado_transparent_mosaic_group1_b000_001_x005888_y001792.png,nublado,1024,1024,5888,1792,ORIGEN_DENTRO_NO_VERIFICADO,1,False
+train/_annotations.coco.json,train,41,nublado__vuelo nublado_transparent_mosaic_group1_b000_001_x005888_y002560.png,nublado,1024,1024,5888,2560,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,42,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x004352_y004352.png,nublado,1024,1024,4352,4352,ORIGEN_DENTRO_NO_VERIFICADO,2,False
+train/_annotations.coco.json,train,43,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x004352_y005120.png,nublado,1024,1024,4352,5120,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,44,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x004352_y005888.png,nublado,1024,1024,4352,5888,ORIGEN_DENTRO_NO_VERIFICADO,2,False
+train/_annotations.coco.json,train,45,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x004352_y006656.png,nublado,1024,1024,4352,6656,ORIGEN_DENTRO_NO_VERIFICADO,4,False
+train/_annotations.coco.json,train,46,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005120_y004352.png,nublado,1024,1024,5120,4352,ORIGEN_DENTRO_NO_VERIFICADO,2,False
+train/_annotations.coco.json,train,47,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005120_y005120.png,nublado,1024,1024,5120,5120,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,48,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005120_y005888.png,nublado,1024,1024,5120,5888,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,49,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005120_y006656.png,nublado,1024,1024,5120,6656,ORIGEN_DENTRO_NO_VERIFICADO,4,False
+train/_annotations.coco.json,train,50,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005888_y004352.png,nublado,1024,1024,5888,4352,ORIGEN_DENTRO_NO_VERIFICADO,2,False
+train/_annotations.coco.json,train,51,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005888_y005120.png,nublado,1024,1024,5888,5120,ORIGEN_DENTRO_NO_VERIFICADO,4,False
+train/_annotations.coco.json,train,52,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005888_y005888.png,nublado,1024,1024,5888,5888,ORIGEN_DENTRO_NO_VERIFICADO,2,False
+train/_annotations.coco.json,train,53,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005888_y006656.png,nublado,1024,1024,5888,6656,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,54,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y004352.png,nublado,1024,1024,6656,4352,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,55,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y005120.png,nublado,1024,1024,6656,5120,ORIGEN_DENTRO_NO_VERIFICADO,9,False
+train/_annotations.coco.json,train,56,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y005888.png,nublado,1024,1024,6656,5888,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,57,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y006656.png,nublado,1024,1024,6656,6656,ORIGEN_DENTRO_NO_VERIFICADO,6,False
+train/_annotations.coco.json,train,58,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x000256_y009984.png,nublado,1024,1024,256,9984,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,59,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x000256_y010752.png,nublado,1024,1024,256,10752,ORIGEN_DENTRO_NO_VERIFICADO,1,False
+train/_annotations.coco.json,train,60,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001024_y008448.png,nublado,1024,1024,1024,8448,ORIGEN_DENTRO_NO_VERIFICADO,6,False
+train/_annotations.coco.json,train,61,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001024_y009216.png,nublado,1024,1024,1024,9216,ORIGEN_DENTRO_NO_VERIFICADO,5,False
+train/_annotations.coco.json,train,62,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001024_y009984.png,nublado,1024,1024,1024,9984,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,63,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001024_y010752.png,nublado,1024,1024,1024,10752,ORIGEN_DENTRO_NO_VERIFICADO,2,False
+train/_annotations.coco.json,train,64,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001792_y008448.png,nublado,1024,1024,1792,8448,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,65,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001792_y009216.png,nublado,1024,1024,1792,9216,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,66,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001792_y010752.png,nublado,1024,1024,1792,10752,ORIGEN_DENTRO_NO_VERIFICADO,6,False
+train/_annotations.coco.json,train,67,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x002560_y008448.png,nublado,1024,1024,2560,8448,ORIGEN_DENTRO_NO_VERIFICADO,10,False
+train/_annotations.coco.json,train,68,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x002560_y009216.png,nublado,1024,1024,2560,9216,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,69,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x002560_y010752.png,nublado,1024,1024,2560,10752,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+train/_annotations.coco.json,train,70,nublado__vuelo nublado_transparent_mosaic_group1_b003_000_x002560_y012544.png,nublado,1024,1024,2560,12544,ORIGEN_DENTRO_NO_VERIFICADO,1,False
+train/_annotations.coco.json,train,71,nublado__vuelo nublado_transparent_mosaic_group1_b003_001_x004352_y012544.png,nublado,1024,1024,4352,12544,ORIGEN_DENTRO_NO_VERIFICADO,4,False
+train/_annotations.coco.json,train,72,nublado__vuelo nublado_transparent_mosaic_group1_b003_001_x005120_y012544.png,nublado,1024,1024,5120,12544,ORIGEN_DENTRO_NO_VERIFICADO,4,False
+valid/_annotations.coco.json,val,1,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y005120.png,nublado,1024,1024,1024,5120,ORIGEN_DENTRO_NO_VERIFICADO,7,False
+valid/_annotations.coco.json,val,2,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y005888.png,nublado,1024,1024,1024,5888,ORIGEN_DENTRO_NO_VERIFICADO,4,False
+valid/_annotations.coco.json,val,3,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y006656.png,nublado,1024,1024,1024,6656,ORIGEN_DENTRO_NO_VERIFICADO,5,False
+valid/_annotations.coco.json,val,4,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001792_y004352.png,nublado,1024,1024,1792,4352,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+valid/_annotations.coco.json,val,5,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001792_y005120.png,nublado,1024,1024,1792,5120,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+valid/_annotations.coco.json,val,6,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001792_y005888.png,nublado,1024,1024,1792,5888,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+valid/_annotations.coco.json,val,7,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001792_y006656.png,nublado,1024,1024,1792,6656,ORIGEN_DENTRO_NO_VERIFICADO,1,False
+valid/_annotations.coco.json,val,8,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x002560_y004352.png,nublado,1024,1024,2560,4352,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+valid/_annotations.coco.json,val,9,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x002560_y005120.png,nublado,1024,1024,2560,5120,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+valid/_annotations.coco.json,val,10,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x002560_y005888.png,nublado,1024,1024,2560,5888,ORIGEN_DENTRO_NO_VERIFICADO,3,False
+valid/_annotations.coco.json,val,11,nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x002560_y006656.png,nublado,1024,1024,2560,6656,ORIGEN_DENTRO_NO_VERIFICADO,4,False

@@ -1,0 +1,166 @@
+{
+  "dataset": "C:\\Users\\rodri\\Downloads\\Recidencia\\UAV_Pinus_Lawsonii\\Modelo-Regresion1.0\\SIGMAD_DATASET_V2\\E2_PILOTO_COMBINADO_COCO.zip",
+  "archivos_coco": [
+    {
+      "archivo": "train/_annotations.coco.json",
+      "split_segun_nombre": "train",
+      "imagenes": 72,
+      "anotaciones": 497,
+      "categorias": [
+        {
+          "id": 1,
+          "name": "tree_crown",
+          "supercategory": "arbol"
+        }
+      ],
+      "dimensiones": {
+        "1024x1024": 72
+      },
+      "formatos_segmentacion": {
+        "Poligonos": 497
+      },
+      "imagenes_sin_anotaciones": 0,
+      "ids_imagen_huerfanos": 0,
+      "ids_imagen_duplicados": 0,
+      "ejemplos_imagenes": [
+        {
+          "id": 1,
+          "file_name": "anterior__tile_x02304_y13056_png.rf.8c5a3b449ef6834392c2023f2241132a.jpg",
+          "width": 1024,
+          "height": 1024,
+          "domain": "anterior",
+          "source_file_name": "tile_x02304_y13056_png.rf.8c5a3b449ef6834392c2023f2241132a.jpg",
+          "source_image_id": 1,
+          "block_id": "historico"
+        },
+        {
+          "id": 2,
+          "file_name": "anterior__tile_x02304_y16896_png.rf.2609d41cc148ee0a7dfb6129bdd91e8b.jpg",
+          "width": 1024,
+          "height": 1024,
+          "domain": "anterior",
+          "source_file_name": "tile_x02304_y16896_png.rf.2609d41cc148ee0a7dfb6129bdd91e8b.jpg",
+          "source_image_id": 3,
+          "block_id": "historico"
+        },
+        {
+          "id": 3,
+          "file_name": "anterior__tile_x03072_y14592_png.rf.9df3cc9ec765d12d5258a671f7e5bc54.jpg",
+          "width": 1024,
+          "height": 1024,
+          "domain": "anterior",
+          "source_file_name": "tile_x03072_y14592_png.rf.9df3cc9ec765d12d5258a671f7e5bc54.jpg",
+          "source_image_id": 5,
+          "block_id": "historico"
+        },
+        {
+          "id": 4,
+          "file_name": "anterior__tile_x03072_y15360_png.rf.543f5430eb7bc9627ac4d8ec7b587532.jpg",
+          "width": 1024,
+          "height": 1024,
+          "domain": "anterior",
+          "source_file_name": "tile_x03072_y15360_png.rf.543f5430eb7bc9627ac4d8ec7b587532.jpg",
+          "source_image_id": 6,
+          "block_id": "historico"
+        },
+        {
+          "id": 5,
+          "file_name": "anterior__tile_x03072_y16128_png.rf.e4e8a094d9321909ecdb7f2761fb48ab.jpg",
+          "width": 1024,
+          "height": 1024,
+          "domain": "anterior",
+          "source_file_name": "tile_x03072_y16128_png.rf.e4e8a094d9321909ecdb7f2761fb48ab.jpg",
+          "source_image_id": 7,
+          "block_id": "historico"
+        }
+      ]
+    },
+    {
+      "archivo": "valid/_annotations.coco.json",
+      "split_segun_nombre": "val",
+      "imagenes": 11,
+      "anotaciones": 39,
+      "categorias": [
+        {
+          "id": 1,
+          "name": "tree_crown",
+          "supercategory": "arbol"
+        }
+      ],
+      "dimensiones": {
+        "1024x1024": 11
+      },
+      "formatos_segmentacion": {
+        "Poligonos": 39
+      },
+      "imagenes_sin_anotaciones": 0,
+      "ids_imagen_huerfanos": 0,
+      "ids_imagen_duplicados": 0,
+      "ejemplos_imagenes": [
+        {
+          "id": 1,
+          "file_name": "nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y005120.png",
+          "width": 1024,
+          "height": 1024,
+          "domain": "nublado",
+          "source_file_name": "vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y005120.png",
+          "source_image_id": 10,
+          "block_id": "001:000"
+        },
+        {
+          "id": 2,
+          "file_name": "nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y005888.png",
+          "width": 1024,
+          "height": 1024,
+          "domain": "nublado",
+          "source_file_name": "vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y005888.png",
+          "source_image_id": 11,
+          "block_id": "001:000"
+        },
+        {
+          "id": 3,
+          "file_name": "nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y006656.png",
+          "width": 1024,
+          "height": 1024,
+          "domain": "nublado",
+          "source_file_name": "vuelo nublado_transparent_mosaic_group1_b001_000_x001024_y006656.png",
+          "source_image_id": 12,
+          "block_id": "001:000"
+        },
+        {
+          "id": 4,
+          "file_name": "nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001792_y004352.png",
+          "width": 1024,
+          "height": 1024,
+          "domain": "nublado",
+          "source_file_name": "vuelo nublado_transparent_mosaic_group1_b001_000_x001792_y004352.png",
+          "source_image_id": 13,
+          "block_id": "001:000"
+        },
+        {
+          "id": 5,
+          "file_name": "nublado__vuelo nublado_transparent_mosaic_group1_b001_000_x001792_y005120.png",
+          "width": 1024,
+          "height": 1024,
+          "domain": "nublado",
+          "source_file_name": "vuelo nublado_transparent_mosaic_group1_b001_000_x001792_y005120.png",
+          "source_image_id": 14,
+          "block_id": "001:000"
+        }
+      ]
+    }
+  ],
+  "manifiestos": [],
+  "total_archivos": 89,
+  "extensiones": {
+    ".json": 3,
+    ".jpg": 35,
+    ".png": 48,
+    ".md": 1,
+    ".csv": 2
+  },
+  "imagenes_por_split_ruta": {
+    "train": 72,
+    "val": 11
+  }
+}

@@ -1,0 +1,59 @@
+{
+    "archivo": "Vuelo Nublado.tif",
+    "peso_gb": 0.1983,
+    "ancho_px": 8652,
+    "alto_px": 14427,
+    "bandas": 4,
+    "dtype": [
+        "uint8",
+        "uint8",
+        "uint8",
+        "uint8"
+    ],
+    "crs": "EPSG:32614",
+    "epsg": 32614,
+    "crs_proyectado": true,
+    "resolucion_x": 0.020870000000000003,
+    "resolucion_y": 0.020870000000000003,
+    "area_pixel": 0.0004355569000000001,
+    "transformacion_afin": [
+        0.020870000000000003,
+        0.0,
+        380704.91824,
+        0.0,
+        -0.020870000000000003,
+        2127670.01207
+    ],
+    "nodata": null,
+    "bounds": [
+        380704.91824,
+        2127368.92058,
+        380885.48548000003,
+        2127670.01207
+    ],
+    "interpretacion_bandas": [
+        "red",
+        "green",
+        "blue",
+        "alpha"
+    ],
+    "bloques_raster": [
+        [
+            1,
+            8652
+        ],
+        [
+            1,
+            8652
+        ],
+        [
+            1,
+            8652
+        ],
+        [
+            1,
+            8652
+        ]
+    ],
+    "compresion": "lzw"
+}

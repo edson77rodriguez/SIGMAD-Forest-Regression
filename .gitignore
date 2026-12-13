@@ -1,0 +1,50 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+.conda/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Configuración personal
+.vscode/
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Datos forestales privados y derivados
+01_Datos/Originales/
+01_Datos/Procesados/
+01_Datos/Experimentales/
+
+# Archivos fotogramétricos
+*.tif
+*.tiff
+*.las
+*.laz
+
+# Modelos y resultados generados
+03_Modelos/
+04_Resultados/
+06_Exportaciones/
+*.joblib
+*.pkl
+*.pth
+*.pt
+*.zip
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store

@@ -1,0 +1,16 @@
+{
+  "run_id": "20261210_193702_698612",
+  "directorio": "C:\\Users\\rodri\\Downloads\\Recidencia\\UAV_Pinus_Lawsonii\\Modelo-Regresion1.0\\SIGMAD_DATASET_V2\\03_tiles\\protected_train\\20261210_193702_698612",
+  "imagenes": 9,
+  "instancias": 37,
+  "copas_completas_unicas": 13,
+  "copas_solo_parciales": 8,
+  "copas_totales_unicas": 21,
+  "ventanas_descartadas": 8,
+  "ids_objetivo_no_recuperadas": [
+    "original:OBJ_338"
+  ],
+  "aprovechamiento_pct": 18.4211,
+  "cobertura_verificada": false,
+  "aprobada_entrenamiento": false
+}

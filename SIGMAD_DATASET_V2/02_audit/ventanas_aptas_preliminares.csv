@@ -1,0 +1,8 @@
+tile_id,x_pixel,y_pixel,tile_size,copas_completas,copas_cortadas,pendientes,divisiones,conflictivas,rechazadas,ids_completas,ids_cortadas,ids_pendientes,ids_divisiones,ids_conflictivas,apta_preliminar,cobertura_verificada,particion
+T640_X3912_Y294,3912,294,640,2,0,0,0,0,1,"[""original:OBJ_338"", ""master:da9a2463-780f-439f-9a9e-b45b94e23b76""]",[],[],[],[],True,False,SIN_ASIGNAR
+T640_X6293_Y2634,6293,2634,640,1,0,0,0,0,0,"[""original:OBJ_080""]",[],[],[],[],True,False,SIN_ASIGNAR
+T640_X5302_Y13050,5302,13050,640,1,0,0,0,0,0,"[""original:OBJ_323""]",[],[],[],[],True,False,SIN_ASIGNAR
+T1024_X5110_Y13063,5110,13063,1024,1,0,0,0,0,0,"[""original:OBJ_323""]",[],[],[],[],True,False,SIN_ASIGNAR
+T1024_X5315_Y13063,5315,13063,1024,1,0,0,0,0,0,"[""original:OBJ_323""]",[],[],[],[],True,False,SIN_ASIGNAR
+T640_X2410_Y271,2410,271,640,1,0,0,0,0,0,"[""original:OBJ_332""]",[],[],[],[],True,False,SIN_ASIGNAR
+T640_X2410_Y399,2410,399,640,1,0,0,0,0,0,"[""original:OBJ_332""]",[],[],[],[],True,False,SIN_ASIGNAR

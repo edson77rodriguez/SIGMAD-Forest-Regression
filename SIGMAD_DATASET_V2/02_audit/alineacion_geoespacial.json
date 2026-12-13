@@ -1,0 +1,25 @@
+{
+    "crs_geojson": "EPSG:4326",
+    "crs_raster": "EPSG:32614",
+    "capa_maestra": {
+        "total": 554,
+        "dentro_completamente": 554,
+        "parcialmente_dentro": 0,
+        "fuera": 0,
+        "invalidas": 0,
+        "vacias": 0
+    },
+    "copas_corregidas": {
+        "total": 114,
+        "dentro_completamente": 114,
+        "parcialmente_dentro": 0,
+        "fuera": 0,
+        "invalidas": 0,
+        "vacias": 0
+    },
+    "areas_corregidas_m2": {
+        "minima": 3.0282918647656016,
+        "maxima": 180.58686627201547,
+        "promedio": 41.77759303005586
+    }
+}

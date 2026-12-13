@@ -1,0 +1,25 @@
+legacy_annotation_id,legacy_image_id,source_image_id,imagen,block_id,normalizada_o_traza_incompleta,sigmad_uuid,categoria_sigmad,iou,segundo_iou,legacy_completa,sigmad_completa,estado_fusion,aprobada_entrenamiento
+391,44,23,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x004352_y005888.png,001:001,False,original:OBJ_110,pendiente,0.889353,0.0,True,True,RECUPERABLE_CANDIDATA,False
+396,45,24,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x004352_y006656.png,001:001,False,original:OBJ_423,pendiente,0.867749,0.004262,True,True,RECUPERABLE_CANDIDATA,False
+402,48,27,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005120_y005888.png,001:001,False,original:OBJ_104,pendiente,0.924636,0.000627,True,True,RECUPERABLE_CANDIDATA,False
+405,49,28,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005120_y006656.png,001:001,False,original:OBJ_156,pendiente,0.859031,0.000231,True,True,RECUPERABLE_CANDIDATA,False
+409,50,29,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005888_y004352.png,001:001,False,original:OBJ_076,pendiente,0.823366,0.0,True,True,RECUPERABLE_CANDIDATA,False
+415,52,31,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005888_y005888.png,001:001,False,original:OBJ_430,pendiente,0.913055,3e-06,True,True,RECUPERABLE_CANDIDATA,False
+417,53,32,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x005888_y006656.png,001:001,False,original:OBJ_162,pendiente,0.934205,0.0,True,True,RECUPERABLE_CANDIDATA,False
+421,54,33,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y004352.png,001:001,False,original:OBJ_081,pendiente,0.854291,0.0,True,True,RECUPERABLE_CANDIDATA,False
+426,55,34,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y005120.png,001:001,False,original:OBJ_128,pendiente,0.769272,0.0,True,True,RECUPERABLE_CANDIDATA,False
+428,55,34,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y005120.png,001:001,False,original:OBJ_115,pendiente,0.908274,0.000126,True,True,RECUPERABLE_CANDIDATA,False
+429,55,34,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y005120.png,001:001,False,original:OBJ_121,pendiente,0.859788,0.0,True,True,RECUPERABLE_CANDIDATA,False
+430,55,34,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y005120.png,001:001,False,original:OBJ_120,pendiente,0.777148,0.000456,True,True,RECUPERABLE_CANDIDATA,False
+432,56,35,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y005888.png,001:001,False,original:OBJ_122,pendiente,0.83309,6.6e-05,True,True,RECUPERABLE_CANDIDATA,False
+434,56,35,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y005888.png,001:001,False,original:OBJ_118,pendiente,0.81748,0.0,True,True,RECUPERABLE_CANDIDATA,False
+440,57,36,nublado__vuelo nublado_transparent_mosaic_group1_b001_001_x006656_y006656.png,001:001,False,original:OBJ_178,pendiente,0.843907,0.000263,True,True,RECUPERABLE_CANDIDATA,False
+458,62,41,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001024_y009984.png,002:000,False,original:OBJ_229,pendiente,0.891098,0.007144,True,True,RECUPERABLE_CANDIDATA,False
+460,63,42,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001024_y010752.png,002:000,False,original:OBJ_231,pendiente,0.81113,0.0,True,True,RECUPERABLE_CANDIDATA,False
+462,64,43,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001792_y008448.png,002:000,False,original:OBJ_447,pendiente,0.808866,0.008549,True,True,RECUPERABLE_CANDIDATA,False
+464,65,44,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001792_y009216.png,002:000,False,original:OBJ_185,pendiente,0.862221,0.0,True,True,RECUPERABLE_CANDIDATA,False
+470,66,46,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001792_y010752.png,002:000,False,original:OBJ_476,pendiente,0.781147,0.0,True,True,RECUPERABLE_CANDIDATA,False
+471,66,46,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x001792_y010752.png,002:000,False,original:OBJ_515,pendiente,0.770117,0.003203,True,True,RECUPERABLE_CANDIDATA,False
+488,69,50,nublado__vuelo nublado_transparent_mosaic_group1_b002_000_x002560_y010752.png,002:000,False,original:OBJ_234,pendiente,0.785733,0.0,True,True,RECUPERABLE_CANDIDATA,False
+489,70,51,nublado__vuelo nublado_transparent_mosaic_group1_b003_000_x002560_y012544.png,003:000,False,original:OBJ_284,pendiente,0.881021,0.002229,True,True,RECUPERABLE_CANDIDATA,False
+491,71,52,nublado__vuelo nublado_transparent_mosaic_group1_b003_001_x004352_y012544.png,003:001,False,original:OBJ_298,pendiente,0.852085,0.0,True,True,RECUPERABLE_CANDIDATA,False

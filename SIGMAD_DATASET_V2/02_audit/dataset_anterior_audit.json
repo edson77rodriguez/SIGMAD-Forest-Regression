@@ -1,0 +1,22 @@
+{
+  "archivo": "C:\\Users\\rodri\\Downloads\\Recidencia\\UAV_Pinus_Lawsonii\\Modelo-Regresion1.0\\SIGMAD_DATASET_V2\\E2_PILOTO_COMBINADO_COCO.zip",
+  "peso_mb": 91.72,
+  "manifiestos": [
+    "train/_annotations.coco.json",
+    "valid/_annotations.coco.json"
+  ],
+  "particiones": {
+    "train": 72,
+    "val": 0,
+    "valid": 11,
+    "test": 0
+  },
+  "total_archivos": 89,
+  "extensiones": {
+    ".json": 3,
+    ".jpg": 35,
+    ".png": 48,
+    ".md": 1,
+    ".csv": 2
+  }
+}

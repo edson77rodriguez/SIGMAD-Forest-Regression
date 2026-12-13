@@ -1,0 +1,73 @@
+﻿split,image_id,annotation_id,archivo_exportado,linea_yolo,iou_conversion,error_area_conversion_pct,origen,tipo,annotation_uuid,species_original,species_normalized,field_tree_id,visibility,boundary_confidence,review_status,species_field_verified,fraccion_visible,archivo_mascara
+train,37,375,train_0037.png,1,1.0,0.0,SIGMAD_CORRECCION_HUMANA,no_determinado,original:OBJ_041,ND,indeterminada,,ND,ND,edited,False,,
+train,37,376,train_0037.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+train,38,377,train_0038.png,1,1.0,0.0,SIGMAD_CORRECCION_HUMANA,no_determinado,original:OBJ_040,QR,Quercus rugosa,,F,media,edited,False,,
+train,38,378,train_0038.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+train,38,379,train_0038.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+train,39,380,train_0039.png,1,1.0,0.0,SIGMAD_CORRECCION_HUMANA,no_determinado,original:OBJ_040,QR,Quercus rugosa,,F,media,edited,False,,
+train,39,381,train_0039.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+train,73,498,train_0073.png,1,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_020,QR,Quercus rugosa,,F,media,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5404_Y1512\instance_001.png
+train,73,499,train_0073.png,2,0.9999412666818939,0.005873676791145106,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_047,ND,indeterminada,,ND,ND,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5404_Y1512\instance_002.png
+train,73,500,train_0073.png,3,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_051,ND,indeterminada,,ND,ND,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5404_Y1512\instance_003.png
+train,73,501,train_0073.png,4,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_339,PL,Pinus lawsonii,,F,alta,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5404_Y1512\instance_004.png
+train,73,502,train_0073.png,5,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_046,PL,Pinus lawsonii,,M,media,edited,False,0.70296,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5404_Y1512\instance_005.png
+train,73,503,train_0073.png,6,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_356,QR,Quercus rugosa,,M,media,edited,False,0.198719,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5404_Y1512\instance_006.png
+train,75,511,train_0075.png,1,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_013,O,REVISAR:o,,D,baja,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X4451_Y1346\instance_001.png
+train,75,512,train_0075.png,2,0.9999773893775296,0.0022611133722244834,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_041,ND,indeterminada,,ND,ND,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X4451_Y1346\instance_002.png
+train,75,513,train_0075.png,3,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_008,PL,Pinus lawsonii,,M,media,edited,False,0.910635,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X4451_Y1346\instance_003.png
+train,75,514,train_0075.png,4,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_054,PL,Pinus lawsonii,,M,media,edited,False,0.049655,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X4451_Y1346\instance_004.png
+train,76,515,train_0076.png,1,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_051,ND,indeterminada,,ND,ND,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5723_Y1957\instance_001.png
+train,76,516,train_0076.png,2,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_356,QR,Quercus rugosa,,M,media,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5723_Y1957\instance_002.png
+train,76,517,train_0076.png,3,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_040,QR,Quercus rugosa,,F,media,edited,False,0.424565,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5723_Y1957\instance_003.png
+train,76,518,train_0076.png,4,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_046,PL,Pinus lawsonii,,M,media,edited,False,0.161879,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5723_Y1957\instance_004.png
+train,76,519,train_0076.png,5,0.9998936157637797,0.01063955550301454,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_047,ND,indeterminada,,ND,ND,edited,False,0.552985,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5723_Y1957\instance_005.png
+train,76,520,train_0076.png,6,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_048,PL,Pinus lawsonii,,M,media,edited,False,0.211988,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5723_Y1957\instance_006.png
+train,76,521,train_0076.png,7,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_080,QR,Quercus rugosa,,F,alta,edited,False,0.007364,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T1024_X5723_Y1957\instance_007.png
+train,77,522,train_0077.png,1,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_080,QR,Quercus rugosa,,F,alta,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X6037_Y2634\instance_001.png
+train,77,523,train_0077.png,2,0.9995551318716238,0.04450661241098677,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_082,ND,indeterminada,,ND,ND,edited,False,0.210359,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X6037_Y2634\instance_002.png
+train,78,524,train_0078.png,1,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_323,ND,indeterminada,,ND,ND,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X5302_Y13050\instance_001.png
+train,79,525,train_0079.png,1,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_040,QR,Quercus rugosa,,F,media,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X5389_Y2497\instance_001.png
+train,79,526,train_0079.png,2,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_048,PL,Pinus lawsonii,,M,media,edited,False,0.861946,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X5389_Y2497\instance_002.png
+train,81,531,train_0081.png,1,0.9999773893775296,0.0022611133722244834,SIGMAD_NUEVA_INSTANCIA,completa,original:OBJ_041,ND,indeterminada,,ND,ND,edited,False,1.0,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X4469_Y1761\instance_001.png
+train,81,532,train_0081.png,2,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_013,O,REVISAR:o,,D,baja,edited,False,0.860844,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X4469_Y1761\instance_002.png
+train,81,533,train_0081.png,3,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_035,QR,Quercus rugosa,,F,alta,edited,False,0.133688,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X4469_Y1761\instance_003.png
+train,81,534,train_0081.png,4,1.0,0.0,SIGMAD_NUEVA_INSTANCIA,parcial,original:OBJ_054,PL,Pinus lawsonii,,M,media,edited,False,0.040575,C:\Users\rodri\Downloads\Recidencia\UAV_Pinus_Lawsonii\Modelo-Regresion1.0\SIGMAD_DATASET_V2\03_tiles\protected_train\20261210_193702_698612\masks\T640_X4469_Y1761\instance_004.png
+valid,1,498,valid_0001.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,1,499,valid_0001.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,1,500,valid_0001.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,1,501,valid_0001.png,4,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,1,502,valid_0001.png,5,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,1,503,valid_0001.png,6,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,1,504,valid_0001.png,7,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,2,505,valid_0002.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,2,506,valid_0002.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,2,507,valid_0002.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,2,508,valid_0002.png,4,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,3,509,valid_0003.png,1,0.9999796084828712,0.0020391517128874386,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,3,510,valid_0003.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,3,511,valid_0003.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,3,512,valid_0003.png,4,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,3,513,valid_0003.png,5,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,4,514,valid_0004.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,4,515,valid_0004.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,4,516,valid_0004.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,5,517,valid_0005.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,5,518,valid_0005.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,5,519,valid_0005.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,6,520,valid_0006.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,6,521,valid_0006.png,2,0.9999801728923785,0.001982710762154017,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,6,522,valid_0006.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,7,523,valid_0007.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,8,524,valid_0008.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,8,525,valid_0008.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,8,526,valid_0008.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,9,527,valid_0009.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,9,528,valid_0009.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,9,529,valid_0009.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,10,530,valid_0010.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,10,531,valid_0010.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,10,532,valid_0010.png,3,0.9997226734281526,0.027740350320995484,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,11,533,valid_0011.png,1,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,11,534,valid_0011.png,2,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,11,535,valid_0011.png,3,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,
+valid,11,536,valid_0011.png,4,1.0,0.0,ETIQUETA_E2_ORIGINAL,no_determinado,,ND,indeterminada,,ND,ND,,False,,

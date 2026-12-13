@@ -1,0 +1,132 @@
+tile_id,x_pixel,y_pixel,tile_size,copas_completas,copas_cortadas,pendientes,divisiones,conflictivas,rechazadas,ids_completas,ids_cortadas,ids_pendientes,ids_divisiones,ids_conflictivas,apta_preliminar,cobertura_verificada,particion,bloque_asignado
+T640_X6293_Y2634,6293,2634,640,1,0,0,0,0,0,"[""original:OBJ_080""]",[],[],[],[],True,False,SIN_ASIGNAR,000:001
+T640_X5302_Y13050,5302,13050,640,1,0,0,0,0,0,"[""original:OBJ_323""]",[],[],[],[],True,False,SIN_ASIGNAR,003:001
+T1024_X5110_Y13063,5110,13063,1024,1,0,0,0,0,0,"[""original:OBJ_323""]",[],[],[],[],True,False,SIN_ASIGNAR,003:001
+T1024_X5315_Y13063,5315,13063,1024,1,0,0,0,0,0,"[""original:OBJ_323""]",[],[],[],[],True,False,SIN_ASIGNAR,003:001
+T1024_X4460_Y405,4460,405,1024,4,2,0,0,0,0,"[""original:OBJ_012"", ""original:OBJ_018"", ""original:OBJ_019"", ""original:OBJ_016""]","[""original:OBJ_006"", ""original:OBJ_008""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5404_Y1512,5404,1512,1024,4,2,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5415_Y1483,5415,1483,1024,4,2,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X4994_Y1512,4994,1512,1024,3,2,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047""]","[""original:OBJ_054"", ""original:OBJ_046""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5006_Y1483,5006,1483,1024,3,2,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047""]","[""original:OBJ_054"", ""original:OBJ_046""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X4444_Y269,4444,269,1024,3,3,0,0,0,0,"[""original:OBJ_012"", ""original:OBJ_018"", ""original:OBJ_019""]","[""original:OBJ_338"", ""original:OBJ_006"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X4444_Y474,4444,474,1024,3,3,0,0,0,0,"[""original:OBJ_012"", ""original:OBJ_018"", ""original:OBJ_019""]","[""original:OBJ_006"", ""original:OBJ_008"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5199_Y1512,5199,1512,1024,3,3,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047""]","[""original:OBJ_054"", ""original:OBJ_046"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5537_Y1458,5537,1458,1024,3,3,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5210_Y1483,5210,1483,1024,3,3,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047""]","[""original:OBJ_054"", ""original:OBJ_046"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5518_Y1548,5518,1548,1024,3,3,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5415_Y1688,5415,1688,1024,3,4,0,0,0,2,"[""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_051""]","[""original:OBJ_339"", ""original:OBJ_046"", ""original:OBJ_040"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5415_Y1893,5415,1893,1024,3,4,0,0,0,2,"[""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_040""]","[""original:OBJ_046"", ""original:OBJ_020"", ""original:OBJ_048"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6043_Y1944,6043,1944,640,2,1,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6043_Y2072,6043,2072,640,2,1,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6062_Y1867,6062,1867,640,2,1,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6062_Y1995,6062,1995,640,2,1,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5998_Y1598,5998,1598,1024,2,1,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5998_Y1803,5998,1803,1024,2,1,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X4451_Y1346,4451,1346,1024,2,2,0,0,0,3,"[""original:OBJ_013"", ""original:OBJ_041""]","[""original:OBJ_008"", ""original:OBJ_054""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5263_Y1371,5263,1371,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5263_Y1499,5263,1499,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5263_Y1627,5263,1627,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5391_Y1371,5391,1371,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5391_Y1499,5391,1499,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5391_Y1627,5391,1627,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5519_Y1371,5519,1371,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5519_Y1499,5519,1499,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5946_Y1458,5946,1458,1024,2,2,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5928_Y1548,5928,1548,1024,2,2,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5928_Y1752,5928,1752,1024,2,2,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5276_Y1378,5276,1378,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5276_Y1506,5276,1506,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5404_Y1378,5404,1378,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5404_Y1506,5404,1506,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5532_Y1378,5532,1378,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5532_Y1506,5532,1506,640,2,2,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5998_Y2007,5998,2007,1024,2,2,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_080""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5519_Y1627,5519,1627,640,2,3,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X4994_Y1307,4994,1307,1024,2,3,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_054"", ""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5199_Y1307,5199,1307,1024,2,3,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5007_Y1186,5007,1186,1024,2,3,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_016"", ""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5007_Y1391,5007,1391,1024,2,3,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_054"", ""original:OBJ_046"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5212_Y1391,5212,1391,1024,2,3,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5416_Y1186,5416,1186,1024,2,3,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5794_Y1598,5794,1598,1024,2,3,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_020"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5404_Y1307,5404,1307,1024,2,4,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5402_Y1972,5402,1972,1024,2,4,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_040""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_048"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5537_Y1254,5537,1254,1024,2,4,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5742_Y1458,5742,1458,1024,2,4,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_339"", ""original:OBJ_046"", ""original:OBJ_020"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5006_Y1688,5006,1688,1024,2,4,0,0,0,1,"[""original:OBJ_020"", ""original:OBJ_047""]","[""original:OBJ_054"", ""original:OBJ_339"", ""original:OBJ_046"", ""original:OBJ_040""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5723_Y1548,5723,1548,1024,2,4,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_339"", ""original:OBJ_046"", ""original:OBJ_020"", ""original:OBJ_047""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5928_Y1957,5928,1957,1024,2,4,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_048"", ""original:OBJ_080""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5212_Y1186,5212,1186,1024,2,4,0,0,0,1,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_016"", ""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5416_Y1391,5416,1391,1024,2,4,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5794_Y1803,5794,1803,1024,2,4,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5794_Y2007,5794,2007,1024,2,4,0,0,0,1,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_048"", ""original:OBJ_080""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X4444_Y679,4444,679,1024,2,5,0,0,0,1,"[""original:OBJ_012"", ""original:OBJ_019""]","[""original:OBJ_006"", ""original:OBJ_008"", ""original:OBJ_018"", ""original:OBJ_016"", ""original:OBJ_013""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5210_Y1688,5210,1688,1024,2,5,0,0,0,1,"[""original:OBJ_020"", ""original:OBJ_047""]","[""original:OBJ_054"", ""original:OBJ_339"", ""original:OBJ_046"", ""original:OBJ_051"", ""original:OBJ_040""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5518_Y1752,5518,1752,1024,2,5,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_040""]","[""original:OBJ_046"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_048"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5518_Y1957,5518,1957,1024,2,5,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_040""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_048"", ""original:OBJ_356"", ""original:OBJ_080""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5723_Y1752,5723,1752,1024,2,5,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_040"", ""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5723_Y1957,5723,1957,1024,2,5,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_040"", ""original:OBJ_048"", ""original:OBJ_080""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4377_Y1346,4377,1346,640,1,1,0,0,0,3,"[""original:OBJ_008""]","[""original:OBJ_013""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4438_Y1410,4438,1410,640,1,1,0,0,0,3,"[""original:OBJ_013""]","[""original:OBJ_008""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5389_Y2497,5389,2497,640,1,1,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5517_Y2497,5517,2497,640,1,1,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5317_Y2529,5317,2529,640,1,1,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5445_Y2529,5445,2529,640,1,1,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6037_Y2634,6037,2634,640,1,1,0,0,0,0,"[""original:OBJ_080""]","[""original:OBJ_082""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6037_Y2762,6037,2762,640,1,1,0,0,0,0,"[""original:OBJ_080""]","[""original:OBJ_082""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6165_Y2634,6165,2634,640,1,1,0,0,0,0,"[""original:OBJ_080""]","[""original:OBJ_082""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6165_Y2762,6165,2762,640,1,1,0,0,0,0,"[""original:OBJ_080""]","[""original:OBJ_082""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6293_Y2762,6293,2762,640,1,1,0,0,0,0,"[""original:OBJ_080""]","[""original:OBJ_082""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6062_Y2123,6062,2123,640,1,1,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6190_Y2123,6190,2123,640,1,1,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6318_Y2123,6318,2123,640,1,1,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4438_Y1538,4438,1538,640,1,2,0,0,0,3,"[""original:OBJ_013""]","[""original:OBJ_008"", ""original:OBJ_041""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4438_Y1666,4438,1666,640,1,2,0,0,0,2,"[""original:OBJ_013""]","[""original:OBJ_008"", ""original:OBJ_041""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4728_Y520,4728,520,640,1,2,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_018"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4856_Y264,4856,264,640,1,2,0,0,0,0,"[""original:OBJ_018""]","[""original:OBJ_019"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4856_Y392,4856,392,640,1,2,0,0,0,0,"[""original:OBJ_018""]","[""original:OBJ_019"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4764_Y538,4764,538,640,1,2,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_018"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4764_Y666,4764,666,640,1,2,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_018"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4764_Y794,4764,794,640,1,2,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_018"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5389_Y2241,5389,2241,640,1,2,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_047"", ""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5389_Y2369,5389,2369,640,1,2,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_047"", ""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4597_Y1761,4597,1761,640,1,2,0,0,0,2,"[""original:OBJ_041""]","[""original:OBJ_013"", ""original:OBJ_054""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5402_Y1880,5402,1880,640,1,2,0,0,0,0,"[""original:OBJ_047""]","[""original:OBJ_046"", ""original:OBJ_020""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6043_Y1816,6043,1816,640,1,2,0,0,0,1,"[""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5276_Y1250,5276,1250,640,1,2,0,0,0,1,"[""original:OBJ_339""]","[""original:OBJ_046"", ""original:OBJ_020""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5404_Y1250,5404,1250,640,1,2,0,0,0,1,"[""original:OBJ_339""]","[""original:OBJ_046"", ""original:OBJ_020""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5532_Y1250,5532,1250,640,1,2,0,0,0,1,"[""original:OBJ_339""]","[""original:OBJ_046"", ""original:OBJ_020""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6190_Y1867,6190,1867,640,1,2,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6190_Y1995,6190,1995,640,1,2,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6318_Y1867,6318,1867,640,1,2,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X6318_Y1995,6318,1995,640,1,2,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X6203_Y1598,6203,1598,1024,1,2,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X6203_Y1803,6203,1803,1024,1,2,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_051""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4377_Y1090,4377,1090,640,1,3,0,0,0,1,"[""original:OBJ_008""]","[""original:OBJ_006"", ""original:OBJ_012"", ""original:OBJ_013""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4377_Y1218,4377,1218,640,1,3,0,0,0,3,"[""original:OBJ_008""]","[""original:OBJ_006"", ""original:OBJ_012"", ""original:OBJ_013""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4416_Y683,4416,683,640,1,3,0,0,0,0,"[""original:OBJ_012""]","[""original:OBJ_006"", ""original:OBJ_018"", ""original:OBJ_019""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4416_Y939,4416,939,640,1,3,0,0,0,0,"[""original:OBJ_012""]","[""original:OBJ_006"", ""original:OBJ_008"", ""original:OBJ_019""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4508_Y538,4508,538,640,1,3,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_006"", ""original:OBJ_012"", ""original:OBJ_018""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4508_Y666,4508,666,640,1,3,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_006"", ""original:OBJ_012"", ""original:OBJ_018""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4636_Y538,4636,538,640,1,3,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_012"", ""original:OBJ_018"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4636_Y666,4636,666,640,1,3,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_012"", ""original:OBJ_018"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4636_Y794,4636,794,640,1,3,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_012"", ""original:OBJ_018"", ""original:OBJ_016""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5261_Y2241,5261,2241,640,1,3,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_054"", ""original:OBJ_047"", ""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5517_Y2241,5517,2241,640,1,3,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5517_Y2369,5517,2369,640,1,3,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_048""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4469_Y1761,4469,1761,640,1,3,0,0,0,2,"[""original:OBJ_041""]","[""original:OBJ_013"", ""original:OBJ_054"", ""original:OBJ_035""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5787_Y1944,5787,1944,640,1,3,0,0,0,1,"[""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5915_Y1816,5915,1816,640,1,3,0,0,0,1,"[""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5915_Y1944,5915,1944,640,1,3,0,0,0,1,"[""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5915_Y2072,5915,2072,640,1,3,0,0,0,1,"[""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X6178_Y2366,6178,2366,1024,1,3,0,0,0,1,"[""original:OBJ_080""]","[""original:OBJ_051"", ""original:OBJ_082"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X6203_Y2007,6203,2007,1024,1,3,0,0,0,1,"[""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_051"", ""original:OBJ_080""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4416_Y811,4416,811,640,1,4,0,0,0,0,"[""original:OBJ_012""]","[""original:OBJ_006"", ""original:OBJ_008"", ""original:OBJ_018"", ""original:OBJ_019""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X4508_Y794,4508,794,640,1,4,0,0,0,0,"[""original:OBJ_019""]","[""original:OBJ_006"", ""original:OBJ_012"", ""original:OBJ_008"", ""original:OBJ_018""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5787_Y1816,5787,1816,640,1,4,0,0,0,2,"[""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T640_X5787_Y2072,5787,2072,640,1,4,0,0,0,1,"[""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_040"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5973_Y2366,5973,2366,1024,1,4,0,0,0,1,"[""original:OBJ_080""]","[""original:OBJ_051"", ""original:OBJ_048"", ""original:OBJ_082"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X4451_Y1141,4451,1141,1024,1,5,0,0,0,3,"[""original:OBJ_013""]","[""original:OBJ_006"", ""original:OBJ_012"", ""original:OBJ_008"", ""original:OBJ_016"", ""original:OBJ_041""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5742_Y1254,5742,1254,1024,1,5,0,0,0,2,"[""original:OBJ_046""]","[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5330_Y2260,5330,2260,1024,1,5,0,0,0,2,"[""original:OBJ_040""]","[""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_048"", ""original:OBJ_082"", ""original:OBJ_356""]",[],[],[],False,False,SIN_ASIGNAR,000:001
+T1024_X5402_Y2177,5402,2177,1024,1,6,0,0,0,2,"[""original:OBJ_040""]","[""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_048"", ""original:OBJ_082"", ""original:OBJ_356"", ""original:OBJ_080""]",[],[],[],False,False,SIN_ASIGNAR,000:001

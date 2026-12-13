@@ -1,0 +1,12 @@
+tile_id,x_pixel,y_pixel,tile_size,copas_completas,copas_cortadas,pendientes,divisiones,conflictivas,rechazadas,ids_completas,ids_cortadas,ids_pendientes,ids_divisiones,ids_conflictivas,apta_preliminar,cobertura_verificada,particion,bloque_asignado,aprobada_entrenamiento
+T1024_X4460_Y405,4460,405,1024,4,2,0,0,0,0,"[""original:OBJ_012"", ""original:OBJ_018"", ""original:OBJ_019"", ""original:OBJ_016""]","[""original:OBJ_006"", ""original:OBJ_008""]",[],[],[],False,False,train,000:001,False
+T1024_X5404_Y1512,5404,1512,1024,4,2,0,0,0,2,"[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_051""]","[""original:OBJ_046"", ""original:OBJ_356""]",[],[],[],False,False,train,000:001,False
+T1024_X4451_Y1346,4451,1346,1024,2,2,0,0,0,3,"[""original:OBJ_013"", ""original:OBJ_041""]","[""original:OBJ_008"", ""original:OBJ_054""]",[],[],[],False,False,train,000:001,False
+T1024_X5723_Y1957,5723,1957,1024,2,5,0,0,0,2,"[""original:OBJ_051"", ""original:OBJ_356""]","[""original:OBJ_046"", ""original:OBJ_047"", ""original:OBJ_040"", ""original:OBJ_048"", ""original:OBJ_080""]",[],[],[],False,False,train,000:001,False
+T640_X6037_Y2634,6037,2634,640,1,1,0,0,0,0,"[""original:OBJ_080""]","[""original:OBJ_082""]",[],[],[],False,False,train,000:001,False
+T1024_X5110_Y13063,5110,13063,1024,1,0,0,0,0,0,"[""original:OBJ_323""]",[],[],[],[],True,False,train,003:001,False
+T640_X5389_Y2497,5389,2497,640,1,1,0,0,0,1,"[""original:OBJ_040""]","[""original:OBJ_048""]",[],[],[],False,False,train,000:001,False
+T640_X4377_Y1090,4377,1090,640,1,3,0,0,0,1,"[""original:OBJ_008""]","[""original:OBJ_006"", ""original:OBJ_012"", ""original:OBJ_013""]",[],[],[],False,False,train,000:001,False
+T1024_X5742_Y1254,5742,1254,1024,1,5,0,0,0,2,"[""original:OBJ_046""]","[""original:OBJ_339"", ""original:OBJ_020"", ""original:OBJ_047"", ""original:OBJ_051"", ""original:OBJ_356""]",[],[],[],False,False,train,000:001,False
+T1024_X4444_Y269,4444,269,1024,3,3,0,0,0,0,"[""original:OBJ_012"", ""original:OBJ_018"", ""original:OBJ_019""]","[""original:OBJ_338"", ""original:OBJ_006"", ""original:OBJ_016""]",[],[],[],False,False,train,000:001,False
+T640_X4469_Y1761,4469,1761,640,1,3,0,0,0,2,"[""original:OBJ_041""]","[""original:OBJ_013"", ""original:OBJ_054"", ""original:OBJ_035""]",[],[],[],False,False,train,000:001,False
